@@ -14,6 +14,10 @@ Built on top of refact0r's midnight theme, it extends the base with a refined co
 ## Design Philosophy
 The colours come straight from the reactor core in UCC2 – cool dark greys and blues for the background, warm orange for the important bits. It’s meant to feel like you’re sitting at an engineering terminal, but without hurting your eyes. The theme uses `oklch` colours so they stay consistent on different screens, and you can turn the blur on/off depending on how much “glass” you want.
 
+## Screenshots
+### Main display
+![Chat view](assets/screenshot-chat.png)
+
 ## Installation
 ### BetterDiscord
 1. Download the `omega_core.theme.css` file from the [releases](../../releases) page (or clone the repo).
