@@ -4,6 +4,18 @@ Chromatic Development Group's custom Discord theme for BD/Vencord for CDG person
 
 Built on top of refact0r's midnight theme, it extends the base with a refined color palette based on UCC2: AΞTΞRNUS RΞWIRΞD's reactor lighting, tweaked components, and a few extra quality-of-life adjustments.
 
+## Table of Contents
+- [Features](#features)
+- [Design Philosophy](#design-philosophy)
+- [Screenshots](#screenshots)
+- [Installation](#installation)
+  - [BetterDiscord](#betterdiscord)
+  - [Vencord](#vencord)
+- [Customisation](#customisation)
+- [Contributing](#contributing)
+- [License](#license)
+- [Credits](#credits)
+
 ## Features
 - A custom orange (#FF512D) for buttons and highlights – that’s the reactor glow.
 - Optional blur on panels (toggle it in the CSS with `--panel-blur` and set `--blur-amount` – 12px by default).
