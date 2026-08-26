@@ -17,6 +17,8 @@ The colours come straight from the reactor core in UCC2 – cool dark greys and 
 ## Screenshots
 ### Main display
 ![Chat view](assets/screenshot-chat.png)
+### Friends display
+![Home view](assets/screenshot-friends.png)
 
 ## Installation
 ### BetterDiscord
